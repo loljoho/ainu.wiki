@@ -123,4 +123,27 @@ This section contains features to be implemented in future releases.
 
 <!-- /div class="section" -->
 
+* * *
+
+<!-- div class="section" -->
+
+## <a id="_potential_-section"></a>Potential Features
+
+This section contains features that may or may not be considered for future releases.
+
+**Modules**
+ - Metadata Reader
+ - Channel Moderation
+ - Duck Hunt
+
+**3rd Party APIs**
+ - GasBuddy
+ - Last.fm
+ - IMDb
+ - giphy.com
+ - Wikipedia
+ - LMGTFY
+
+<!-- /div class="section" -->
+
 <!-- /div class="doc-container" -->
