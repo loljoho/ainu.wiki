@@ -14,6 +14,7 @@ Welcome to the ainu wiki!
   - <a href="#_reminders">Reminders</a>
   - <a href="#_quotes">Quotes</a>
   - <a href="#_google">Google</a>
+- <a href="#_potential-section">Potential Features</a>
 
 <!-- /div class="toc-container" -->
 
@@ -115,7 +116,6 @@ This section contains features to be implemented in future releases.
 **Commands**
 
 - `google`, `g` - retrieves and links first result for `query` from Google
-- `youtube`, `yt` - retrieves and links first result for `query` from YouTube
 
 **Notes**
 
@@ -127,22 +127,33 @@ This section contains features to be implemented in future releases.
 
 <!-- div class="section" -->
 
-## <a id="_potential_-section"></a>Potential Features
+## <a id="_potential-section"></a>Potential Features
 
 This section contains features that may or may not be considered for future releases.
 
-**Modules**
- - Metadata Reader
- - Channel Moderation
- - Duck Hunt
+### Modules
+ - Channel Moderation - typical IRC chan ops functionalities
+ - Duck Hunt - duck à la Snoonet
+ - GoalQuest - RPG game system to promote goals and productivity 
+ - Metadata Reader - automatically display metadata in response to URLs
 
-**3rd Party APIs**
- - GasBuddy
+### 3rd Party APIs
+
+**Social**
  - Last.fm
+ - Letterboxd
+ - TV Time
+
+**Information**
+ - GasBuddy
  - IMDb
- - giphy.com
- - Wikipedia
  - LMGTFY
+ - Wikipedia
+
+**Multimedia**
+ - GIF Search - use GIPHY, Tenor, Gfycat, etc.
+ - Music - https://github.com/anirbanmu/muc
+ - YouTube
 
 <!-- /div class="section" -->
 
